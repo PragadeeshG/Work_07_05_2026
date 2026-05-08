@@ -1,0 +1,15 @@
+create table if not exists retail_country_addition_task_group_components(
+task_group_number varchar(255) not null,
+system_info varchar(255) null,
+component_achieved char null,
+component_grp Integer null,
+component_grp_id varchar(255) null,
+affected_downstreams varchar(255) null,
+impacted_environment Integer null,
+test_phase Integer null,
+test_activity varchar(255) null,
+issue_description Integer null,
+planned_start_date  varchar(255) null,
+planned_end_date varchar(255) null,
+due_date varchar(255) null,
+constraint retail_country_addition_task_group_components_pk primary key(task_group_number));
